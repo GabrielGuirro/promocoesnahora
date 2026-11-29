@@ -44,9 +44,16 @@ Procure por `data-group="..."` e troque o `href` do link correspondente:
 
 Depois de trocar, clique em cada linha e confirme que o grupo abre no aplicativo certo. Mantenha `target="_blank"` e `rel="noopener"`.
 
-## Publicar no GitHub Pages
+## Publicar no Cloudflare Pages
 
-O site já está preparado para o Pages (arquivo `.nojekyll` incluído).
+O site está hospedado no **Cloudflare Pages**, no projeto `promocoesnahora`, conectado a este repositório. Cada push na branch `main` gera um novo deploy de produção automaticamente.
+
+- Prévia: **https://promocoesnahora.pages.dev**
+- Build command: *(vazio)*
+- Build output directory: `/`
+- Root directory: *(vazio)*
+
+Para publicar uma alteração:
 
 ```bash
 git add .
@@ -54,31 +61,28 @@ git commit -m "Atualiza o site"
 git push
 ```
 
-No GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → main / (root)**.
-
-A prévia fica em:
-
-```text
-https://gabrielguirro.github.io/promocoesnahora/
-```
+O Cloudflare detecta o push e publica sozinho. No painel: **Workers & Pages → promocoesnahora → Deployments**.
 
 ## Ligar o domínio promocoesnahora.com.br
 
-1. No painel do DNS do domínio, crie os registros **A** para o apex (`@`):
+O domínio já foi adicionado ao Cloudflare e os custom domains `promocoesnahora.com.br` e `www.promocoesnahora.com.br` já estão configurados no projeto Pages. Falta trocar os nameservers no Registro.br.
+
+No Registro.br:
+
+1. Entre na conta e selecione `promocoesnahora.com.br`.
+2. Abra **Alterar servidores DNS**.
+3. Substitua os atuais (`a.auto.dns.br` e `b.auto.dns.br`) por:
 
    ```text
-   185.199.108.153
-   185.199.109.153
-   185.199.110.153
-   185.199.111.153
+   nadia.ns.cloudflare.com
+   vicky.ns.cloudflare.com
    ```
 
-2. Crie um **CNAME** para `www` apontando para `gabrielguirro.github.io`.
-3. No GitHub, em **Settings → Pages → Custom domain**, informe `promocoesnahora.com.br` e salve.
-4. Espere o DNS propagar e marque **Enforce HTTPS**.
-5. Se usar Cloudflare, deixe o proxy desligado (nuvem cinza) enquanto o certificado do GitHub é emitido.
+4. Salve e espere a propagação. Pode levar de alguns minutos a algumas horas.
 
-O GitHub cria o arquivo `CNAME` sozinho ao salvar o domínio. Se preferir fazer isso pelo repositório, renomeie `CNAME.example` para `CNAME` **somente depois** que o DNS estiver apontado. Adicionar o `CNAME` antes do DNS pode tirar a prévia do `github.io` do ar.
+Quando o domínio ficar **Active** no Cloudflare, o certificado do Pages é emitido e o site abre em **https://promocoesnahora.com.br**. Os registros CNAME do apex e do `www` para `promocoesnahora.pages.dev` já estão criados; não crie registros A para o Pages.
+
+O GitHub Pages foi desativado para manter uma única hospedagem de produção.
 
 ## Editar a contagem e as janelas de ofertas
 
@@ -124,7 +128,7 @@ robots.txt            regras para buscadores
 sitemap.xml           sitemap
 assets/               fotos, ícone do iOS, imagem de compartilhamento e a fonte
 assets/fonts/         Archivo em woff2 (self-hosted)
-CNAME.example         exemplo do arquivo de domínio personalizado
+_headers              cache e cabeçalhos de segurança do Cloudflare Pages
 ```
 
 ## Fotos e créditos
