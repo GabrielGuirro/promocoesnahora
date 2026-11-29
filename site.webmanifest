@@ -1,0 +1,22 @@
+{
+  "name": "Promoções na Hora",
+  "short_name": "Promoções",
+  "description": "12 grupos de ofertas por nicho no WhatsApp e no Telegram.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ff5a00",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
