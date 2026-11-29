@@ -3,64 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>404 | Promoções na Hora</title>
+  <title>404 | Promoção na Hora</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0A0A0A">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      background: #0a0a0a;
-      color: #ffffff;
-      font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-    }
-    main { width: 100%; max-width: 640px; }
-    .brand {
-      margin: 0 0 48px;
-      color: #ff5a00;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      text-decoration: none;
-    }
-    h1 {
-      margin: 0 0 16px;
-      font-size: clamp(64px, 16vw, 140px);
-      font-weight: 800;
-      letter-spacing: -0.06em;
-      line-height: 0.85;
-    }
-    p {
-      max-width: 34ch;
-      margin: 0 0 28px;
-      color: #c9c4be;
-      font-size: 18px;
-      line-height: 1.5;
-    }
-    a.back {
-      display: inline-block;
-      padding: 15px 22px;
-      background: #ff5a00;
-      color: #0a0a0a;
-      font-size: 16px;
-      font-weight: 700;
-      text-decoration: none;
-    }
-    a.back:hover { background: #ffffff; }
-    a:focus-visible { outline: 3px solid #ff5a00; outline-offset: 3px; }
-  </style>
+  <meta name="theme-color" content="#FF5A00">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <main>
-    <a class="brand" href="/">promoções na hora</a>
-    <h1>404.</h1>
-    <p>Essa página saiu da promoção. Os 12 grupos continuam no lugar.</p>
-    <a class="back" href="/">Voltar para o início</a>
+<body class="inner-page">
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Promoção na Hora, início">
+        <img class="brand-mark" src="assets/logo-mark.svg" width="42" height="42" alt="">
+        <span class="brand-name">Promoção <mark>na Hora</mark></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="notfound">
+    <div class="shell">
+      <div class="notfound-inner">
+        <h1>404.</h1>
+        <p>Essa oferta expirou. As ofertas de hoje estão na página inicial.</p>
+        <a class="btn btn--dark" href="/">Voltar para as ofertas</a>
+      </div>
+    </div>
   </main>
+
 </body>
 </html>

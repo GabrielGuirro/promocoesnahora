@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Promoção na Hora">
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <g fill="none" stroke="#ff5a00" stroke-width="2.4" stroke-linecap="round">
+    <path d="M7 31h9"/>
+    <path d="M5 37h11"/>
+    <path d="M8 43h8"/>
+  </g>
+  <path d="M18 25h28l-2.4 27H20.4L18 25Z" fill="none" stroke="#ff5a00" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M26.5 25v-4.2a6.8 6.8 0 0 1 13.6 0V25" fill="none" stroke="#ff5a00" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="33.5" cy="39" r="7.1" fill="#0a0a0a" stroke="#ffffff" stroke-width="2.2"/>
+  <path d="M33.5 34.6v4.7l3 1.9" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M46 20.5 52.8 17l3.1 7.1-6.8 3.5-3.1-7.1Z" fill="#ffffff"/>
+  <circle cx="49.2" cy="20.9" r="1.2" fill="#0a0a0a"/>
+  <text x="50.2" y="25.7" font-family="Arial, Helvetica, sans-serif" font-size="5.4" font-weight="700" fill="#0a0a0a">%</text>
+  <path d="M46 22.5 44.5 25" stroke="#ffffff" stroke-width="1.1"/>
+</svg>
