@@ -102,7 +102,7 @@ O logo vetorial está em `assets/logo-mark.svg`; a referência em `assets/logo-o
 
 ## Cloudflare Pages
 
-O projeto está no Cloudflare Pages como `promocoesnahora`, conectado ao GitHub. Cada push na branch `main` gera um deploy de produção automaticamente.
+O projeto está no Cloudflare Pages como `promocoesnahora`, conectado ao GitHub. Cada push na branch `main` gera um deploy de produção automaticamente. O Pages serve as páginas sem a extensão `.html` (`/grupos`, `/privacidade`, `/creditos`); os links com `.html` redirecionam para a versão limpa.
 
 - Build command: *(vazio)*
 - Build output directory: `/`
