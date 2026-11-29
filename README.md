@@ -122,7 +122,8 @@ favicon.svg           ícone do site
 site.webmanifest      manifest do PWA
 robots.txt            regras para buscadores
 sitemap.xml           sitemap
-assets/               fotos, ícone do iOS e imagem de compartilhamento
+assets/               fotos, ícone do iOS, imagem de compartilhamento e a fonte
+assets/fonts/         Archivo em woff2 (self-hosted)
 CNAME.example         exemplo do arquivo de domínio personalizado
 ```
 
@@ -130,7 +131,7 @@ CNAME.example         exemplo do arquivo de domínio personalizado
 
 As quatro fotos são de **Wilfredor**, de feiras livres em São Paulo, em domínio público (**CC0 1.0**), via Wikimedia Commons. Elas aparecem no painel laranja e são apenas atmosfera: não são fotos dos grupos, de produtos ou de atendimento. A lista com os links de origem está em `creditos.html`.
 
-A fonte **Archivo** é de Omnibus-Type, sob a SIL Open Font License 1.1, carregada pelo Google Fonts. Os ícones de WhatsApp, Telegram e as setas foram desenhados em SVG no próprio projeto.
+A fonte **Archivo** é de Omnibus-Type, sob a SIL Open Font License 1.1. O arquivo woff2 está em `assets/fonts/` e é servido pelo próprio site, sem requisição ao Google Fonts. Os ícones de WhatsApp, Telegram e as setas foram desenhados em SVG no próprio projeto.
 
 ## Contato
 

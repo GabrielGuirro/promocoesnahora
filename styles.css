@@ -3,6 +3,15 @@
    Preço baixo, na hora certa.
    ========================================================= */
 
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("assets/fonts/archivo-latin.woff2") format("woff2");
+}
+
 :root {
   --black: #0a0a0a;
   --white: #ffffff;
