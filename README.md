@@ -13,7 +13,6 @@ Landing page e diretório de grupos de ofertas: **12 nichos**, com WhatsApp e Te
 index.html       home com hero, ofertas, CTA dos grupos, como funciona e dúvidas
 grupos.html      os 12 cards de grupos, cada um com WhatsApp e Telegram
 privacidade.html política de privacidade
-creditos.html    créditos das fotos dos grupos, logo, produtos e fonte
 404.html         página de erro
 ```
 
@@ -94,15 +93,15 @@ A home não repete os cards: ela mostra a lista dos 12 nichos e leva para `grupo
 
 ## Fotos
 
-As 12 fotos dos cards de grupo estão em `assets/grupo-*.jpg`. São fotos de banco aberto (Wikimedia Commons) usadas como atmosfera dos nichos, não como fotos dos grupos. A lista com autor, licença e link está em `creditos.html`.
+As 12 fotos dos cards de grupo estão em `assets/grupo-*.jpg`. São fotos de banco aberto (Wikimedia Commons) usadas como atmosfera dos nichos, não como fotos dos grupos. A atribuição das imagens CC BY/BY-SA está nesta seção, mais abaixo.
 
 As imagens de produto continuam nas lojas (Amazon/Natura) e são apenas para identificar as ofertas de exemplo. Ao trocar as ofertas, use as imagens do seu feed de afiliado.
 
-O logo vetorial está em `assets/logo-mark.svg`; a referência em `assets/logo-original.png`; a imagem de compartilhamento em `assets/og-promocao-na-hora.jpg`.
+O logo vetorial está em `assets/logo-mark.svg`; a referência original fornecida pela marca está em `assets/logo-original.png`; a imagem de compartilhamento em `assets/og-promocao-na-hora.jpg`.
 
 ## Cloudflare Pages
 
-O projeto está no Cloudflare Pages como `promocoesnahora`, conectado ao GitHub. Cada push na branch `main` gera um deploy de produção automaticamente. O Pages serve as páginas sem a extensão `.html` (`/grupos`, `/privacidade`, `/creditos`); os links com `.html` redirecionam para a versão limpa.
+O projeto está no Cloudflare Pages como `promocoesnahora`, conectado ao GitHub. Cada push na branch `main` gera um deploy de produção automaticamente. O Pages serve as páginas sem a extensão `.html` (`/grupos`, `/privacidade`); os links com `.html` redirecionam para a versão limpa.
 
 - Build command: *(vazio)*
 - Build output directory: `/`
@@ -136,19 +135,27 @@ O arquivo `_headers` define CSP, `X-Frame-Options`, `Referrer-Policy` e cache. E
 
 - [ ] Substituir os 24 links dos grupos e os links gerais do `ofertas.js`.
 - [ ] Substituir as 8 ofertas de exemplo por ofertas reais do Manda Boa.
-- [ ] Confirmar o e-mail `contato@promocoesnahora.com.br` (ou trocar em `index.html`, `privacidade.html` e `creditos.html`).
+- [ ] Confirmar o e-mail `contato@promocoesnahora.com.br` (ou trocar em `index.html` e `privacidade.html`).
 - [ ] Revisar a política de privacidade com quem cuida do jurídico.
-- [ ] Confirmar o aviso de afiliado do rodapé.
+- [ ] Se os links forem de afiliado, definir onde a divulgação será exibida (o rodapé não tem mais o aviso).
 - [ ] Trocar as fotos dos grupos se tiver fotos próprias.
 - [ ] Trocar o logo/favicon se a marca evoluir.
 - [ ] Apontar o novo domínio e atualizar a URL canônica.
 
-## Créditos
+## Licenças e créditos
 
 - Fonte **Archivo**: Omnibus-Type, SIL Open Font License 1.1, servida localmente em `assets/fonts/`.
 - Logo: referência fornecida pela marca; versão vetorial criada para o site.
-- Fotos dos grupos: Wikimedia Commons, com autores e licenças em `creditos.html`.
 - Ícones: SVG desenhados no projeto.
+
+As fotos dos grupos vêm do Wikimedia Commons e foram recortadas/redimensionadas para os cards. As imagens CC0 e de domínio público não exigem crédito; as quatro abaixo são CC BY/BY-SA e a atribuição fica registrada aqui:
+
+- [Used Bags for sale at a Shop](https://commons.wikimedia.org/wiki/File:Used_Bags_for_sale_at_a_Shop.jpg), Ifreshanyi, CC BY-SA 4.0.
+- [Fishing rod & reel, Mahamaya Lake (02)](https://commons.wikimedia.org/wiki/File:Fishing_rod_%26_reel,_Mahamaya_Lake_(02).jpg), Moheen Reeyad, CC BY-SA 4.0.
+- [Cosmetic Bottles, Santa Maria Novella](https://commons.wikimedia.org/wiki/File:Cosmetic_Bottles,_Museum_at_Santa_Maria_Novella,_Florence,_Italy,_l%27Officina_Profuma_Farmaceutica_di_Santa_Maria_Novella.jpg), Didier Olmstead, CC BY-SA 4.0.
+- [Vintage baby stroller](https://commons.wikimedia.org/wiki/File:Vintage_baby_stroller_(33110853082).jpg), Tobias Begemann, CC BY 2.0.
+
+As demais fotos dos grupos são CC0 ou domínio público. A página de créditos foi removida do site a pedido; a atribuição das imagens CC BY/BY-SA permanece neste README.
 
 ## Contato
 
