@@ -89,7 +89,7 @@ Os placeholders são:
 
 Substitua os 24 links no `grupos.html` e os links gerais no `ofertas.js`. O card “Ofertas relâmpago” e os botões da faixa de CTA devem apontar para o mesmo grupo geral.
 
-A home não repete os cards: ela mostra a lista dos 12 nichos e leva para `grupos.html`.
+A home não repete os cards: ela mostra uma parede visual com as fotos dos 12 nichos e leva para `grupos.html`.
 
 ## Fotos
 
